@@ -14,7 +14,9 @@
     --font-weight-normal: 400;
     --font-weight-bold: 700;
     --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
     --radius-2xl: 1rem;
+    --radius-3xl: 1.5rem;
     --ease-in: cubic-bezier(0.4, 0, 1, 1);
     --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
     --default-transition-duration: 150ms;
@@ -217,6 +219,18 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .mr-1 {
+    margin-right: var(--spacing);
+  }
+  .mr-2 {
+    margin-right: calc(var(--spacing) * 2);
+  }
+  .mr-3 {
+    margin-right: calc(var(--spacing) * 3);
+  }
+  .mr-5 {
+    margin-right: calc(var(--spacing) * 5);
+  }
   .flex {
     display: flex;
   }
@@ -328,11 +342,44 @@
   .w-100 {
     width: calc(var(--spacing) * 100);
   }
+  .w-\[\%\] {
+    width: %;
+  }
+  .w-\[0\%\] {
+    width: 0%;
+  }
+  .w-\[15\%\] {
+    width: 15%;
+  }
+  .w-\[15\] {
+    width: 15;
+  }
+  .w-\[25\%\] {
+    width: 25%;
+  }
+  .w-\[25\] {
+    width: 25;
+  }
+  .w-\[30\%\] {
+    width: 30%;
+  }
+  .w-\[40\%\] {
+    width: 40%;
+  }
   .w-\[50\%\] {
     width: 50%;
   }
   .w-\[50\] {
     width: 50;
+  }
+  .w-\[55\%\] {
+    width: 55%;
+  }
+  .w-\[60\%\] {
+    width: 60%;
+  }
+  .w-\[60\] {
+    width: 60;
   }
   .w-\[254px\] {
     width: 254px;
@@ -361,6 +408,9 @@
   .transform-\[rotateX\(-10deg\)_translateZ\(20px\)\] {
     transform: rotateX(-10deg) translateZ(20px);
   }
+  .cursor-pointer {
+    cursor: pointer;
+  }
   .resize {
     resize: both;
   }
@@ -373,11 +423,17 @@
   .justify-between {
     justify-content: space-between;
   }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
   .gap-3 {
     gap: calc(var(--spacing) * 3);
   }
   .gap-5 {
     gap: calc(var(--spacing) * 5);
+  }
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
   }
   .gap-10 {
     gap: calc(var(--spacing) * 10);
@@ -394,8 +450,14 @@
   .rounded-2xl {
     border-radius: var(--radius-2xl);
   }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
   .rounded-lg {
     border-radius: var(--radius-lg);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
   }
   .rounded-t {
     border-top-left-radius: 0.25rem;
@@ -452,8 +514,14 @@
   .bg-\[\#\] {
     background-color: #;
   }
+  .bg-\[\#dcfce7\] {
+    background-color: #dcfce7;
+  }
   .bg-white {
     background-color: var(--color-white);
+  }
+  .px-1 {
+    padding-inline: var(--spacing);
   }
   .px-2 {
     padding-inline: calc(var(--spacing) * 2);
@@ -467,6 +535,9 @@
   .px-7\.5 {
     padding-inline: calc(var(--spacing) * 7.5);
   }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
   }
@@ -475,6 +546,12 @@
   }
   .py-4\.25 {
     padding-block: calc(var(--spacing) * 4.25);
+  }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+  .py-7 {
+    padding-block: calc(var(--spacing) * 7);
   }
   .py-10 {
     padding-block: calc(var(--spacing) * 10);
@@ -578,6 +655,9 @@
   .font-\[inter\] {
     font-family: inter;
   }
+  .font-\[ni\] {
+    font-family: ni;
+  }
   .font-\[nuni\] {
     font-family: nuni;
   }
@@ -602,6 +682,9 @@
   .text-\[16px\] {
     font-size: 16px;
   }
+  .text-\[17px\] {
+    font-size: 17px;
+  }
   .text-\[18px\] {
     font-size: 18px;
   }
@@ -624,6 +707,12 @@
   }
   .text-\[\#\#F7F5EB\] {
     color: ##F7F5EB;
+  }
+  .text-\[\#0A2C3D\] {
+    color: #0A2C3D;
+  }
+  .text-\[\#0\] {
+    color: #0;
   }
   .text-\[\#9ACF49\] {
     color: #9ACF49;
@@ -748,8 +837,26 @@
     .hover\:bg-\[\#22C55E\]:hover {
       background-color: #22C55E;
     }
+    .hover\:bg-\[\#A6A09B\]:hover {
+      background-color: #A6A09B;
+    }
+    .hover\:bg-\[\#F59E0B\]:hover {
+      background-color: #F59E0B;
+    }
     .hover\:bg-\[\#ff5f1f\]:hover {
       background-color: #ff5f1f;
+    }
+    .hover\:text-\[b\]:hover {
+      color: b;
+    }
+    .hover\:text-\[bla\]:hover {
+      color: bla;
+    }
+    .hover\:text-\[black\]:hover {
+      color: black;
+    }
+    .hover\:underline:hover {
+      text-decoration-line: underline;
     }
     .hover\:transform-3d:hover {
       transform-style: preserve-3d;
